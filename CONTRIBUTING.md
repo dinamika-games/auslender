@@ -91,7 +91,7 @@ $GODOT --headless --fixed-fps 30 --path . --script dev/moves/print_replay.gd -- 
 
 ## Checking your changes
 
-Before you push, re-format and run all the checks (the linter, the C# tests, and the scenes started headless):
+Before you push, re-format and run all the checks (the linter of the GDScripts, the linter of the GitHub workflows with actionlint and shellcheck, the C# tests, and the scenes started headless):
 
 ```
 venv/bin/python dev/continuous_integration/precommit.py
